@@ -2,9 +2,15 @@
 import { useEffect, useRef } from "react";
 import * as d3 from "d3";
 
-type Item = { title: string; description: string };
+type Item = { title: string; description?: string };
 
-export default function WheelOfFortune({ data }: { data: Item[] }) {
+export default function WheelOfFortune({
+  data,
+  onResult,
+}: {
+  data: Item[];
+  onResult?: (item: Item) => void;
+}) {
   const chartRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
@@ -180,6 +186,12 @@ export default function WheelOfFortune({ data }: { data: Item[] }) {
           oldrotation = rotation;
           g.on("click", spin);
           const item = data[picked] ?? {};
+          // notify parent that spin finished and provide selected item
+          try {
+            onResult?.(item);
+          } catch (e) {
+            // silent
+          }
         });
     }
 
@@ -189,7 +201,7 @@ export default function WheelOfFortune({ data }: { data: Item[] }) {
     return () => {
       d3.select(containerEl).selectAll("*").remove();
     };
-  }, [data]);
+  }, [data, onResult]);
 
   return (
     <div
