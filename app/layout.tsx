@@ -44,7 +44,7 @@ export default function RootLayout({
           href="https://use.typekit.net/lii4lmq.css"
         ></link>
       </head>
-      <body className={`font-secondary antialiased`}>
+      <body className={`font-secondary antialiased bg-secondary`}>
         {children}
         <Analytics />
       </body>

@@ -27,7 +27,6 @@ export default function CodeNamesPage() {
     { id: "bonuses" as Section, label: "Bonuses", icon: Smile },
     { id: "penalties" as Section, label: "Penalties", icon: Frown },
     { id: "glossary" as Section, label: "Glossary", icon: Book },
-    { id: "other" as Section, label: "Other", icon: MoreHorizontal },
   ];
 
   const bonusItems = [
@@ -251,18 +250,18 @@ export default function CodeNamesPage() {
               <h2 className="text-2xl font-bold text-foreground">Glossary</h2>
               <p className="text-sm text-muted-foreground max-w-prose">
                 Handy definitions for common digital & marketing terms. Scroll
-                or tap a letter to jump to that group.
+                to read each letter group.
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {/* A */}
               <article className="bg-card p-4 rounded-lg shadow-sm">
                 <div className="flex items-center gap-3 mb-3">
                   <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
                     A
                   </div>
-                  <h3 className="text-lg font-semibold">A</h3>
+                  <div className="text-lg font-semibold">A</div>
                 </div>
                 <dl className="space-y-3 text-sm text-muted-foreground">
                   <div>
@@ -306,7 +305,9 @@ export default function CodeNamesPage() {
                     </dd>
                   </div>
                   <div>
-                    <dt className="font-medium text-foreground">API</dt>
+                    <dt className="font-medium text-foreground">
+                      API (Application Programming Interface)
+                    </dt>
                     <dd className="mt-1">
                       A set of rules that allow software to communicate with
                       other software.
@@ -328,7 +329,7 @@ export default function CodeNamesPage() {
                   <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
                     B
                   </div>
-                  <h3 className="text-lg font-semibold">B</h3>
+                  <div className="text-lg font-semibold">B</div>
                 </div>
                 <dl className="space-y-3 text-sm text-muted-foreground">
                   <div>
@@ -380,25 +381,19 @@ export default function CodeNamesPage() {
                       Software used to access websites (e.g., Chrome).
                     </dd>
                   </div>
-                </dl>
-              </article>
-
-              {/* C */}
-              <article className="bg-card p-4 rounded-lg shadow-sm">
-                <div className="flex items-center gap-3 mb-3">
-                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
-                    C
+                  <div>
+                    <dt className="font-medium text-foreground">Bot</dt>
+                    <dd className="mt-1">
+                      An automated software program that performs tasks.
+                    </dd>
                   </div>
-                  <h3 className="text-lg font-semibold">C</h3>
-                </div>
-                <dl className="space-y-3 text-sm text-muted-foreground">
                   <div>
                     <dt className="font-medium text-foreground">
                       Call To Action (CTA)
                     </dt>
                     <dd className="mt-1">
-                      A prompt encouraging users to take action (e.g., “Buy
-                      Now”).
+                      A prompt encouraging users to take action (e.g., "Buy
+                      Now").
                     </dd>
                   </div>
                   <div>
@@ -408,7 +403,17 @@ export default function CodeNamesPage() {
                     </dd>
                   </div>
                   <div>
-                    <dt className="font-medium text-foreground">CMS</dt>
+                    <dt className="font-medium text-foreground">
+                      Cloud Hosting
+                    </dt>
+                    <dd className="mt-1">
+                      Website hosting using distributed cloud resources.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      CMS (Content Management System)
+                    </dt>
                     <dd className="mt-1">
                       Software used to create and manage website content (e.g.,
                       WordPress).
@@ -419,6 +424,119 @@ export default function CodeNamesPage() {
                       Color Palette
                     </dt>
                     <dd className="mt-1">A set of colors used in design.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Community Manager
+                    </dt>
+                    <dd className="mt-1">
+                      Person managing a brand’s online presence and
+                      interactions.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Component</dt>
+                    <dd className="mt-1">
+                      Reusable UI element in design or development.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Conversion</dt>
+                    <dd className="mt-1">
+                      When a user completes a desired action (purchase, signup).
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Cookies</dt>
+                    <dd className="mt-1">
+                      Small text files stored by websites to remember user data.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Crawler / Indexing Robots
+                    </dt>
+                    <dd className="mt-1">
+                      Automated bots that scan the web to index content.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      CSS (Cascading Style Sheets)
+                    </dt>
+                    <dd className="mt-1">
+                      Styling language used to design website appearance.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Cybersecurity
+                    </dt>
+                    <dd className="mt-1">
+                      Protection of digital systems from attacks.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* C */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    C
+                  </div>
+                  <div className="text-lg font-semibold">C</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Call To Action (CTA)
+                    </dt>
+                    <dd className="mt-1">
+                      A prompt encouraging users to take action (e.g., "Buy
+                      Now").
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Cloud</dt>
+                    <dd className="mt-1">
+                      Remote servers used to store and process data online.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Cloud Hosting
+                    </dt>
+                    <dd className="mt-1">
+                      Website hosting using distributed cloud resources.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      CMS (Content Management System)
+                    </dt>
+                    <dd className="mt-1">
+                      Software used to create and manage website content (e.g.,
+                      WordPress).
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Color Palette
+                    </dt>
+                    <dd className="mt-1">A set of colors used in design.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Component</dt>
+                    <dd className="mt-1">
+                      Reusable UI element in design or development.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Conversion</dt>
+                    <dd className="mt-1">
+                      When a user completes a desired action (purchase, signup).
+                    </dd>
                   </div>
                   <div>
                     <dt className="font-medium text-foreground">Cookies</dt>
@@ -435,7 +553,7 @@ export default function CodeNamesPage() {
                   <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
                     D
                   </div>
-                  <h3 className="text-lg font-semibold">D</h3>
+                  <div className="text-lg font-semibold">D</div>
                 </div>
                 <dl className="space-y-3 text-sm text-muted-foreground">
                   <div>
@@ -461,22 +579,101 @@ export default function CodeNamesPage() {
                     <dt className="font-medium text-foreground">Debug</dt>
                     <dd className="mt-1">To identify and fix code errors.</dd>
                   </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Design</dt>
+                    <dd className="mt-1">
+                      The visual and functional structure of a digital
+                      interface.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Design Guidelines
+                    </dt>
+                    <dd className="mt-1">
+                      Rules that govern how a design should be created.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Design System
+                    </dt>
+                    <dd className="mt-1">
+                      A collection of reusable components and standards for
+                      consistent design.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Display / RTB (Real-Time Bidding)
+                    </dt>
+                    <dd className="mt-1">
+                      Automated buying of online ad inventory.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      DNS (Domain Name System)
+                    </dt>
+                    <dd className="mt-1">
+                      System that matches domain names with IP addresses.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Domain Name</dt>
+                    <dd className="mt-1">
+                      The web address typed in a browser (e.g., example.com).
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Double opt-in
+                    </dt>
+                    <dd className="mt-1">
+                      Subscription method requiring double confirmation from the
+                      user.
+                    </dd>
+                  </div>
                 </dl>
               </article>
 
-              {/* E - grouped */}
+              {/* E */}
               <article className="bg-card p-4 rounded-lg shadow-sm">
                 <div className="flex items-center gap-3 mb-3">
                   <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
                     E
                   </div>
-                  <h3 className="text-lg font-semibold">E</h3>
+                  <div className="text-lg font-semibold">E</div>
                 </div>
                 <dl className="space-y-3 text-sm text-muted-foreground">
                   <div>
                     <dt className="font-medium text-foreground">E-commerce</dt>
                     <dd className="mt-1">
                       Buying and selling goods/services online.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Earned / Paid / Owned Media
+                    </dt>
+                    <dd className="mt-1">
+                      Categories of media exposure: organic, paid, or
+                      brand-owned.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Endpoint</dt>
+                    <dd className="mt-1">
+                      Specific URL where an API receives requests.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Engagement Rate
+                    </dt>
+                    <dd className="mt-1">
+                      Measure of interactions (likes, comments, shares) relative
+                      to audience size.
                     </dd>
                   </div>
                   <div>
@@ -487,26 +684,28 @@ export default function CodeNamesPage() {
                   </div>
                   <div>
                     <dt className="font-medium text-foreground">
-                      Engagement Rate
+                      Ergonomie web (Web Ergonomics)
                     </dt>
                     <dd className="mt-1">
-                      Measure of interactions relative to audience size.
+                      Making web interfaces easy and efficient to use.
                     </dd>
                   </div>
                 </dl>
               </article>
 
-              {/* F - grouped */}
+              {/* F */}
               <article className="bg-card p-4 rounded-lg shadow-sm">
                 <div className="flex items-center gap-3 mb-3">
                   <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
                     F
                   </div>
-                  <h3 className="text-lg font-semibold">F</h3>
+                  <div className="text-lg font-semibold">F</div>
                 </div>
                 <dl className="space-y-3 text-sm text-muted-foreground">
                   <div>
-                    <dt className="font-medium text-foreground">FAQ</dt>
+                    <dt className="font-medium text-foreground">
+                      FAQ (Frequently Asked Questions)
+                    </dt>
                     <dd className="mt-1">
                       A page answering common user questions.
                     </dd>
@@ -518,67 +717,753 @@ export default function CodeNamesPage() {
                     </dd>
                   </div>
                   <div>
+                    <dt className="font-medium text-foreground">
+                      Feuille de style / CSS
+                    </dt>
+                    <dd className="mt-1">
+                      Style sheet defining how a website looks.
+                    </dd>
+                  </div>
+                  <div>
                     <dt className="font-medium text-foreground">Figma</dt>
                     <dd className="mt-1">
                       Collaborative design and prototyping tool.
                     </dd>
                   </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Firewall</dt>
+                    <dd className="mt-1">
+                      Security tool controlling traffic entering or leaving a
+                      network.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Phishing</dt>
+                    <dd className="mt-1">
+                      Fraud technique to steal information.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Fil d’Ariane (Breadcrumb)
+                    </dt>
+                    <dd className="mt-1">
+                      Navigation element showing the user’s path.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Funnel</dt>
+                    <dd className="mt-1">
+                      Stages a user goes through before converting.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Function</dt>
+                    <dd className="mt-1">
+                      A block of code that performs a specific task.
+                    </dd>
+                  </div>
                 </dl>
               </article>
 
-              {/* remaining letters grouped to keep layout compact */}
+              {/* G */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    G
+                  </div>
+                  <div className="text-lg font-semibold">G</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">Git</dt>
+                    <dd className="mt-1">
+                      Version control system for tracking code changes.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Google Bot</dt>
+                    <dd className="mt-1">
+                      Google’s crawler that scans websites for indexing.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Growth Hacking
+                    </dt>
+                    <dd className="mt-1">
+                      Fast, innovative strategies to achieve rapid growth.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Grid System</dt>
+                    <dd className="mt-1">
+                      Structured layout framework used in design.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* H */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    H
+                  </div>
+                  <div className="text-lg font-semibold">H</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      HTTP / HTTPS
+                    </dt>
+                    <dd className="mt-1">
+                      Protocols used to transfer data online (HTTPS is secure).
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Hosting / Hébergement
+                    </dt>
+                    <dd className="mt-1">
+                      Service storing website files online.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      HTML (HyperText Markup Language)
+                    </dt>
+                    <dd className="mt-1">
+                      Language structuring website content.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* I */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    I
+                  </div>
+                  <div className="text-lg font-semibold">I</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">Icon</dt>
+                    <dd className="mt-1">Small graphic symbol.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Illustrator</dt>
+                    <dd className="mt-1">Adobe tool for vector graphics.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Impressions</dt>
+                    <dd className="mt-1">
+                      Number of times an ad or post is displayed.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Influencer</dt>
+                    <dd className="mt-1">
+                      Person influencing an audience’s buying decisions.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Infographic</dt>
+                    <dd className="mt-1">
+                      Visual representation of information.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Interaction Design
+                    </dt>
+                    <dd className="mt-1">
+                      Creating interactive digital experiences.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* J */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    J
+                  </div>
+                  <div className="text-lg font-semibold">J</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">JavaScript</dt>
+                    <dd className="mt-1">
+                      Programming language for interactive website features.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* K */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    K
+                  </div>
+                  <div className="text-lg font-semibold">K</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      KPI (Key Performance Indicator)
+                    </dt>
+                    <dd className="mt-1">
+                      Metrics used to measure performance.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Keylogger</dt>
+                    <dd className="mt-1">Malware that records keystrokes.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Keywords</dt>
+                    <dd className="mt-1">
+                      Words users type into search engines.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* L */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    L
+                  </div>
+                  <div className="text-lg font-semibold">L</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Landing Page
+                    </dt>
+                    <dd className="mt-1">
+                      Page designed to convert visitors into leads or customers.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Layout</dt>
+                    <dd className="mt-1">Arrangement of elements on a page.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Lead</dt>
+                    <dd className="mt-1">
+                      Person who shows interest in a product or service.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Lead Nurturing
+                    </dt>
+                    <dd className="mt-1">
+                      Strategy to grow relationships with leads until they
+                      convert.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Loop</dt>
+                    <dd className="mt-1">
+                      Code structure repeating a set of instructions.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* M */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    M
+                  </div>
+                  <div className="text-lg font-semibold">M</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">Malware</dt>
+                    <dd className="mt-1">Malicious software.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Marketing Automation
+                    </dt>
+                    <dd className="mt-1">
+                      Tools that automate marketing actions.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Metaverse</dt>
+                    <dd className="mt-1">
+                      Virtual digital universe combining VR/AR.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Middleware</dt>
+                    <dd className="mt-1">
+                      Software layer connecting different applications.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Mockup</dt>
+                    <dd className="mt-1">
+                      Static visual representation of a design.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Meme</dt>
+                    <dd className="mt-1">
+                      Viral cultural element shared online.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* N */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    N
+                  </div>
+                  <div className="text-lg font-semibold">N</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Navigateur (Browser)
+                    </dt>
+                    <dd className="mt-1">Software used to access websites.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Network</dt>
+                    <dd className="mt-1">
+                      Connected system allowing devices to communicate.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Newsletter / Mailing List
+                    </dt>
+                    <dd className="mt-1">
+                      E-mail messages sent regularly to subscribers.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* O */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    O
+                  </div>
+                  <div className="text-lg font-semibold">O</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">Open Source</dt>
+                    <dd className="mt-1">
+                      Software whose source code is publicly available.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Opt-in / Opt-out
+                    </dt>
+                    <dd className="mt-1">
+                      Consent to receive or refuse communications.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Owned Media</dt>
+                    <dd className="mt-1">
+                      Platforms a brand controls (website, newsletter).
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* P */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    P
+                  </div>
+                  <div className="text-lg font-semibold">P</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Page d’accueil / Homepage
+                    </dt>
+                    <dd className="mt-1">The main entry page of a website.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Persona</dt>
+                    <dd className="mt-1">
+                      Fictional representation of a target user.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Photoshop</dt>
+                    <dd className="mt-1">Image editing tool by Adobe.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Pixel</dt>
+                    <dd className="mt-1">
+                      Smallest unit of a digital image or display.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Plug-in</dt>
+                    <dd className="mt-1">
+                      Add-on that adds features to software.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Positioning / Ranking
+                    </dt>
+                    <dd className="mt-1">
+                      Place of a website in search engine results.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Premiere Pro
+                    </dt>
+                    <dd className="mt-1">Adobe tool for video editing.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Prototype</dt>
+                    <dd className="mt-1">
+                      Early model used to test design ideas.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* Q */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    Q
+                  </div>
+                  <div className="text-lg font-semibold">Q</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">Query</dt>
+                    <dd className="mt-1">
+                      Request for information from a database or search engine.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* R */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    R
+                  </div>
+                  <div className="text-lg font-semibold">R</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">Ranking</dt>
+                    <dd className="mt-1">
+                      A website’s position in search results.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Responsive Design
+                    </dt>
+                    <dd className="mt-1">
+                      Layout adapting to all screen sizes.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Retargeting</dt>
+                    <dd className="mt-1">
+                      Ads shown to users who previously interacted with a site.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      ROI (Return on Investment)
+                    </dt>
+                    <dd className="mt-1">Measurement of profitability.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      RTB (Real-Time Bidding)
+                    </dt>
+                    <dd className="mt-1">
+                      Automated real-time auction for ad displays.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* S */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    S
+                  </div>
+                  <div className="text-lg font-semibold">S</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      SEA (Search Engine Advertising)
+                    </dt>
+                    <dd className="mt-1">Paid search advertising.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      SEO (Search Engine Optimization)
+                    </dt>
+                    <dd className="mt-1">
+                      Techniques to improve search engine ranking.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      SEM (Search Engine Marketing)
+                    </dt>
+                    <dd className="mt-1">
+                      All strategies to gain visibility on search engines.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Server</dt>
+                    <dd className="mt-1">
+                      Computer providing data/services to other computers.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Session</dt>
+                    <dd className="mt-1">
+                      A user’s interaction period with a website.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Sitemap</dt>
+                    <dd className="mt-1">
+                      File listing all website pages to help indexing.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Social Ads</dt>
+                    <dd className="mt-1">
+                      Paid advertisements on social media.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Spam</dt>
+                    <dd className="mt-1">Unsolicited or excessive messages.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Storyboard</dt>
+                    <dd className="mt-1">
+                      Visual sequence representing scenes of a video.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Streaming</dt>
+                    <dd className="mt-1">
+                      Real-time delivery of audio/video content.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Storytelling
+                    </dt>
+                    <dd className="mt-1">
+                      Art of telling stories to communicate a message.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* T */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    T
+                  </div>
+                  <div className="text-lg font-semibold">T</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">Terminal</dt>
+                    <dd className="mt-1">
+                      Text interface to interact with a computer system.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Template / Gabarit
+                    </dt>
+                    <dd className="mt-1">
+                      Predefined layout or file structure.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Traffic</dt>
+                    <dd className="mt-1">Number of visitors to a website.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Typography</dt>
+                    <dd className="mt-1">Art of arranging text and fonts.</dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* U */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    U
+                  </div>
+                  <div className="text-lg font-semibold">U</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      UI (User Interface)
+                    </dt>
+                    <dd className="mt-1">
+                      Visual elements through which users interact.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      URL (Uniform Resource Locator)
+                    </dt>
+                    <dd className="mt-1">Web address of a resource.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      User Journey
+                    </dt>
+                    <dd className="mt-1">
+                      Path a user follows across touchpoints.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      UX (User Experience)
+                    </dt>
+                    <dd className="mt-1">
+                      Overall experience of a user when interacting with a
+                      product.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">UX Writing</dt>
+                    <dd className="mt-1">
+                      Writing clear and useful interface text.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* V */}
+              <article className="bg-card p-4 rounded-lg shadow-sm">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
+                    V
+                  </div>
+                  <div className="text-lg font-semibold">V</div>
+                </div>
+                <dl className="space-y-3 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground">Variable</dt>
+                    <dd className="mt-1">
+                      A named value that can change in programming.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Versioning</dt>
+                    <dd className="mt-1">
+                      Tracking and managing changes in code.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      VR (Virtual Reality)
+                    </dt>
+                    <dd className="mt-1">Immersive digital environment.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      VPN (Virtual Private Network)
+                    </dt>
+                    <dd className="mt-1">
+                      Secure encrypted connection to a network.
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+
+              {/* W */}
               <article className="bg-card p-4 rounded-lg shadow-sm col-span-full">
                 <div className="flex items-center gap-3 mb-3">
                   <div className="h-10 w-10 flex items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg">
-                    G–W
+                    W
                   </div>
-                  <h3 className="text-lg font-semibold">Other terms</h3>
+                  <div className="text-lg font-semibold">W</div>
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-muted-foreground">
+                <dl className="space-y-3 text-sm text-muted-foreground">
                   <div>
-                    <p>
-                      <strong>Git</strong> — Version control system for tracking
-                      code changes.
-                    </p>
-                    <p className="mt-2">
-                      <strong>HTTP / HTTPS</strong> — Protocols used to transfer
-                      data online.
-                    </p>
-                    <p className="mt-2">
-                      <strong>JavaScript</strong> — Programming language for
-                      interactive website features.
-                    </p>
-                    <p className="mt-2">
-                      <strong>KPI</strong> — Metrics used to measure
-                      performance.
-                    </p>
-                    <p className="mt-2">
-                      <strong>Landing Page</strong> — Page designed to convert
-                      visitors into leads or customers.
-                    </p>
+                    <dt className="font-medium text-foreground">
+                      Web Analytics
+                    </dt>
+                    <dd className="mt-1">
+                      Tracking and analyzing website data.
+                    </dd>
                   </div>
                   <div>
-                    <p>
-                      <strong>Malware</strong> — Malicious software.
-                    </p>
-                    <p className="mt-2">
-                      <strong>Network</strong> — Connected system allowing
-                      devices to communicate.
-                    </p>
-                    <p className="mt-2">
-                      <strong>Open Source</strong> — Software whose source code
-                      is publicly available.
-                    </p>
-                    <p className="mt-2">
-                      <strong>Opt-in / Opt-out</strong> — Consent to receive or
-                      refuse communications.
-                    </p>
-                    <p className="mt-2">
-                      <strong>Owned Media</strong> — Platforms a brand controls
-                      (website, newsletter).
-                    </p>
+                    <dt className="font-medium text-foreground">Web Culture</dt>
+                    <dd className="mt-1">
+                      Digital practices, trends and behaviors.
+                    </dd>
                   </div>
-                </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Webhook</dt>
+                    <dd className="mt-1">
+                      Automated message sent when an event occurs.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Webmail</dt>
+                    <dd className="mt-1">Email accessed through a browser.</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Widget</dt>
+                    <dd className="mt-1">
+                      Small application or interface component.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Wireframe</dt>
+                    <dd className="mt-1">
+                      Blueprint showing a page’s structure without design.
+                    </dd>
+                  </div>
+                </dl>
               </article>
             </div>
           </div>
